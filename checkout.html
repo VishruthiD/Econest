@@ -1,0 +1,51 @@
+<html>
+<head>
+<title>Payment</title>
+</head>
+<body bgcolor="white">
+<center>
+<h1><font color="brown">PAYMENT DETAILS</font></h1>
+</center>
+<hr>
+<h2>ORDER SUMMARY</h2>
+<table border="1" width="90%" cellpadding="10">
+<tr>
+<th>Product</th>
+<th>Quantity</th>
+<th>Price</th>
+</tr>
+<tr>
+<td>Bamboo Toothbrush</td>
+<td>1</td>
+<td>Rs.99</td>
+</tr>
+<tr>
+<td>Reusable Bottle</td>
+<td>1</td>
+<td>Rs.299</td>
+</tr>
+<tr>
+<th colspan="2">TOTAL</th>
+<th>Rs.398</th>
+</tr>
+</table>
+<h2>SELECT YOUR PAYMENT METHOD</h2>
+<form action="mailto:econest@example.com"
+method="post"
+enctype="text/plain">
+<input type="radio" name="payment" value="COD">
+Cash on Delivery
+<br><br>
+<input type="radio" name="payment" value="UPI">
+UPI
+<br><br>
+<input type="radio" name="payment" value="Card">
+Credit / Debit Card
+<br><br>
+<input type="submit" value="CONFIRM ORDER">
+<input type="reset" value="CLEAR">
+</form>
+<p><b>Note:</b> This is only a sample payment page.
+No actual payment is processed.</p>
+</body>
+</html>
